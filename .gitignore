@@ -1,0 +1,15 @@
+# ARA 2905 — local-first garden host: keep personal data out of git
+node_modules/
+.DS_Store
+*.log
+.env
+.env.*
+!.env.example
+.vscode/
+.idea/
+coverage/
+dist/
+# Guest lists, allergies and private notes stay local
+guests*.json
+private-notes/
+*.local.md
